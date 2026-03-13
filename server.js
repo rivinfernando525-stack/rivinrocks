@@ -5,5 +5,5 @@ const app = express();
 app.use(express.static('public'));
 
 app.listen(PORT, () => {
-    console.log(`Server: Kavindu | Batch: 24.2 | Started at http://localhost:${PORT}`);
+    console.log(`Server: Rivin | Batch: 24.2 | Started at http://localhost:${PORT}`);
 });
